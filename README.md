@@ -280,6 +280,14 @@ CTRL O, THEN "ENTER" AND FINALLY CTRL X to exit
 
 <img width="852" height="354" alt="increment counter" src="https://github.com/user-attachments/assets/252fcabf-c26c-46c5-9737-7960339be2b7" />
 
+# test if your program worked
+
+visit: scan.thru.org
+then paste either your counter id or program id
+
+![Screenshot_22-1-2026_17527_scan thru org](https://github.com/user-attachments/assets/f1ecffd6-4aeb-4085-90ca-aec384e80a6c)
+
+
 # THAT WILL BE ALL
 
 # thanks for using my guide
